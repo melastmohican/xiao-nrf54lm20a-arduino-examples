@@ -6,7 +6,7 @@ Arduino sketches for the Seeed Studio XIAO nRF54LM20A, powered by the Nordic nRF
 
 ## Status
 
-All sketches compile with the versions listed below. Only `hwinfo` has been run on hardware as part of this repository's checks; treat the others, including all LoRa sketches, as untested.
+All sketches compile with the versions listed below. `hwinfo` and all six LoRa sketches have also been run on hardware, the LoRa ones against a Heltec WiFi LoRa 32 V3. The other sketches are only confirmed to compile.
 
 ## Hardware Setup
 
