@@ -29,6 +29,7 @@ All sketches compile with the versions listed below. `hwinfo` and all six LoRa s
   - `DIO1`: `D1`
   - `NRST`: `D2`
   - `BUSY`: `D3`
+  - `RF_SW`: `D5` (receive is about 30 dB weaker if it is not driven)
   - `SCK` / `MISO` / `MOSI`: `D8` / `D9` / `D10`
 - OLED: `SCL` on `D6`, `SDA` on `D7`
 

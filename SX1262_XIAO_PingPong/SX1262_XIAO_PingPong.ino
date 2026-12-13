@@ -65,6 +65,7 @@ void setup() {
   }
 
   radio.setDio2AsRfSwitch(true);
+  radio.setRfSwitchPins(PIN_D5, RADIOLIB_NC);  // D5 = RF_SW, high while receiving
   state = STATE_TX;
 }
 
